@@ -57,7 +57,7 @@ Two decades of public demonstration across platforms from Baidu and Zhihu to Red
 
 George Udny Yule, father of modern statistical theory, discerned a law of aggregation: for any given genus, the most probable state is singularity — to contain but a single species. This is no incidental pattern but a structural principle, resonating through biology, sociology, and political economy alike. In nature and in history, multiplicity is the default; vast unities, though they may arise, are rare — and when they grow beyond balance to become an actuality, like a cancer in the body, the higher order moves to break them apart.
 
-It manifests in two paths:
+Human endeavor is no exception. Societies and powers expand by one of two archetypal routes — each obeying the same law, yet meeting a different fate:
 
 **The Path of the Beast** — force, conquest, coercion; ruling through fear, where the choice is submission or ruin. A rapid-growth system that burns its fuel from outside — and when there is no one left to conquer, it turns inward and devours itself. Like a living cell grown malignant, the overreach summons its own destruction. The Mongol Empire burned bright, then perished when entropy, like a cosmic hand, unthreaded its order.
 
