@@ -1,9 +1,3 @@
-# About the Atlantean Institute
-
-Welcome to the official Atlantean Institute Wiki.  
-
--------
-
 Mission
 -------
 
